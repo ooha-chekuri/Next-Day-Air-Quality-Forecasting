@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Raw data is never edited and is not committed (it is large and has its own licence).
+data/raw/*
+!data/raw/.gitkeep
+data/clean/*
+!data/clean/.gitkeep
+results/models/*
+!results/models/.gitkeep

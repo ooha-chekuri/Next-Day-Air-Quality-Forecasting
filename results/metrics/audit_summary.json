@@ -1,0 +1,264 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "raw_file": {
+    "path": "/home/claude/aqi-project/data/raw/city_day.csv",
+    "sha256": "0d84b21c3e4878bbad8df362f2ab05f61ad959538dddf5918e714077ed3c1847",
+    "status": "unchanged",
+    "saved_sha256": "0d84b21c3e4878bbad8df362f2ab05f61ad959538dddf5918e714077ed3c1847"
+  },
+  "zip_contents": null,
+  "checks": [
+    {
+      "check": "Row count",
+      "report_says": 29531,
+      "found_in_file": 29531,
+      "status": "PASS"
+    },
+    {
+      "check": "Column count",
+      "report_says": 16,
+      "found_in_file": 16,
+      "status": "PASS"
+    },
+    {
+      "check": "Column names match report",
+      "report_says": [
+        "City",
+        "Date",
+        "PM2.5",
+        "PM10",
+        "NO",
+        "NO2",
+        "NOx",
+        "NH3",
+        "CO",
+        "SO2",
+        "O3",
+        "Benzene",
+        "Toluene",
+        "Xylene",
+        "AQI",
+        "AQI_Bucket"
+      ],
+      "found_in_file": [
+        "City",
+        "Date",
+        "PM2.5",
+        "PM10",
+        "NO",
+        "NO2",
+        "NOx",
+        "NH3",
+        "CO",
+        "SO2",
+        "O3",
+        "Benzene",
+        "Toluene",
+        "Xylene",
+        "AQI",
+        "AQI_Bucket"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "Number of cities",
+      "report_says": 26,
+      "found_in_file": 26,
+      "status": "PASS"
+    },
+    {
+      "check": "First date",
+      "report_says": "2015-01-01",
+      "found_in_file": "2015-01-01",
+      "status": "PASS"
+    },
+    {
+      "check": "Last date",
+      "report_says": "2020-07-01",
+      "found_in_file": "2020-07-01",
+      "status": "PASS"
+    },
+    {
+      "check": "Duplicate (City, Date) rows",
+      "report_says": 0,
+      "found_in_file": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing calendar dates inside city histories",
+      "report_says": 0,
+      "found_in_file": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows with missing AQI",
+      "report_says": 4681,
+      "found_in_file": 4681,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows with missing AQI_Bucket",
+      "report_says": 4681,
+      "found_in_file": 4681,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows where only one of AQI / AQI_Bucket is missing",
+      "report_says": 0,
+      "found_in_file": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Labelled rows (AQI_Bucket present)",
+      "report_says": 24850,
+      "found_in_file": 24850,
+      "status": "PASS"
+    },
+    {
+      "check": "Xylene missing (%)",
+      "report_says": 61.32,
+      "found_in_file": 61.32,
+      "status": "PASS"
+    },
+    {
+      "check": "Categories present equal the six expected",
+      "report_says": [
+        "Good",
+        "Moderate",
+        "Poor",
+        "Satisfactory",
+        "Severe",
+        "Very Poor"
+      ],
+      "found_in_file": [
+        "Good",
+        "Moderate",
+        "Poor",
+        "Satisfactory",
+        "Severe",
+        "Very Poor"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "City-selection rule gives 17 cities",
+      "report_says": 17,
+      "found_in_file": 17,
+      "status": "PASS"
+    },
+    {
+      "check": "Selected cities equal the report's list",
+      "report_says": [
+        "Ahmedabad",
+        "Amaravati",
+        "Amritsar",
+        "Bengaluru",
+        "Brajrajnagar",
+        "Chennai",
+        "Delhi",
+        "Gurugram",
+        "Hyderabad",
+        "Jaipur",
+        "Jorapokhar",
+        "Lucknow",
+        "Mumbai",
+        "Patna",
+        "Talcher",
+        "Thiruvananthapuram",
+        "Visakhapatnam"
+      ],
+      "found_in_file": [
+        "Ahmedabad",
+        "Amaravati",
+        "Amritsar",
+        "Bengaluru",
+        "Brajrajnagar",
+        "Chennai",
+        "Delhi",
+        "Gurugram",
+        "Hyderabad",
+        "Jaipur",
+        "Jorapokhar",
+        "Lucknow",
+        "Mumbai",
+        "Patna",
+        "Talcher",
+        "Thiruvananthapuram",
+        "Visakhapatnam"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "n_pass": 16,
+  "n_fail": 0,
+  "selected_cities": [
+    "Ahmedabad",
+    "Amaravati",
+    "Amritsar",
+    "Bengaluru",
+    "Brajrajnagar",
+    "Chennai",
+    "Delhi",
+    "Gurugram",
+    "Hyderabad",
+    "Jaipur",
+    "Jorapokhar",
+    "Lucknow",
+    "Mumbai",
+    "Patna",
+    "Talcher",
+    "Thiruvananthapuram",
+    "Visakhapatnam"
+  ],
+  "findings": [
+    {
+      "issue": "AQI values above 500 (CPCB scale stops at 500)",
+      "detail": "543 rows, max 2049; labels: {'Severe': 543}; top cities: {'Ahmedabad': 412, 'Delhi': 48, 'Patna': 25}",
+      "action": "Keep (decision in report: they stay Severe)."
+    },
+    {
+      "issue": "AQI_Bucket versus AQI ranges",
+      "detail": "0 rows where the label disagrees with the CPCB range for that AQI",
+      "action": "None needed."
+    },
+    {
+      "issue": "Negative pollutant or AQI values",
+      "detail": "0 values",
+      "action": "None needed."
+    },
+    {
+      "issue": "Very large PM2.5 readings (> 900)",
+      "detail": "5 rows, max 950",
+      "action": "Keep (real extreme days or sensor errors cannot be told apart)."
+    },
+    {
+      "issue": "Very large PM10 readings (> 900)",
+      "detail": "4 rows, max 1000",
+      "action": "Keep (real extreme days or sensor errors cannot be told apart)."
+    },
+    {
+      "issue": "Cities with fewer than 1,000 days",
+      "detail": "12 of 26: ['Amaravati', 'Brajrajnagar', 'Talcher', 'Kolkata', 'Guwahati', 'Coimbatore', 'Shillong', 'Chandigarh', 'Bhopal', 'Ernakulam', 'Kochi', 'Aizawl']",
+      "action": "Excluded or limited by the 17-city rule where they start after 2017."
+    },
+    {
+      "issue": "Selected cities with 30%+ of AQI missing",
+      "detail": "[['Ahmedabad', 33.6], ['Mumbai', 61.4], ['Jorapokhar', 34.0]]",
+      "action": "Kept by the rule; they simply contribute fewer labelled examples."
+    },
+    {
+      "issue": "City names with stray whitespace",
+      "detail": "0 rows",
+      "action": "None needed."
+    },
+    {
+      "issue": "Split row counts differ slightly from report section 5.5",
+      "detail": "The report's counts came from the planning trial, which split by ORIGIN date (and those numbers are reproduced exactly by the origin-date column). The specification splits by TARGET date. Difference vs report: {'train': -16, 'validation': -1, 'test': 17}.",
+      "action": "Expected: boundary days move between splits. Needs your OK."
+    }
+  ]
+}

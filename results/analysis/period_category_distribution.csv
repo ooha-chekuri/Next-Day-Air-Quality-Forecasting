@@ -1,0 +1,25 @@
+period,category,support
+pre_lockdown,Good,8
+pre_lockdown,Satisfactory,299
+pre_lockdown,Moderate,398
+pre_lockdown,Poor,164
+pre_lockdown,Very Poor,91
+pre_lockdown,Severe,30
+transition,Good,20
+transition,Satisfactory,165
+transition,Moderate,150
+transition,Poor,22
+transition,Very Poor,5
+transition,Severe,5
+lockdown,Good,76
+lockdown,Satisfactory,591
+lockdown,Moderate,420
+lockdown,Poor,18
+lockdown,Very Poor,0
+lockdown,Severe,0
+post_lockdown,Good,94
+post_lockdown,Satisfactory,240
+post_lockdown,Moderate,140
+post_lockdown,Poor,4
+post_lockdown,Very Poor,0
+post_lockdown,Severe,1

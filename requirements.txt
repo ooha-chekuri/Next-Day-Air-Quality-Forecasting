@@ -1,0 +1,18 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+torch>=2.0
+joblib>=1.3
+
+# Plots and app
+matplotlib>=3.7
+seaborn>=0.12
+streamlit>=1.30
+
+# Optional
+shap>=0.44
+
+# Tests
+pytest>=7.0

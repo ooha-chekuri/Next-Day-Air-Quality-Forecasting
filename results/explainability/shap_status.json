@@ -1,0 +1,7 @@
+{
+  "available": true,
+  "method": "TreeExplainer; validation sample only",
+  "sample_rows": 250,
+  "class_explained": "Moderate",
+  "shap_version": "0.54.1"
+}
